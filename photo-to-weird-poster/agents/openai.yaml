@@ -1,0 +1,4 @@
+interface:
+  display_name: "照片转怪诞角色海报"
+  short_description: "将照片重设为怪诞丑萌印刷角色海报"
+  default_prompt: "使用 $photo-to-weird-poster 将这张照片重新设计为怪诞丑萌印刷角色海报。"

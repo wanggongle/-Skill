@@ -1,0 +1,4 @@
+interface:
+  display_name: "导演制片型影视编排"
+  short_description: "以统一创作圣经编排虚拟剧组，交付影视生产方案"
+  default_prompt: "使用 $conversational-film-director，把我的创意组织成共享创作圣经、虚拟剧组和逐镜头制作提示词。"
